@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AyurAI – Your Health Assistant</title>
+  <meta name="description" content="AI-powered health guidance with Ayurveda knowledge. Educational use only." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <img src="ayurveda-symbol.png" alt="Ayurveda Symbol" class="logo">
+  <h1>AyurAI</h1>
+  <p>Your AI Health Assistant (Educational Use)</p>
+</header>
+
+<main class="container">
+
+  <button class="primary-btn" onclick="openConsultation()">
+    Understand Your Health
+  </button>
+
+  <section id="consultation" class="hidden">
+    <h2>Describe Your Symptoms</h2>
+
+    <textarea id="symptoms"
+      placeholder="Example: fever, cough, body pain for 2 days"></textarea>
+
+    <button onclick="analyzeSymptoms()">Get Guidance</button>
+
+    <div id="result"></div>
+  </section>
+
+  <section class="features">
+    <button onclick="startVoice()">🎤 Voice Assistant</button>
+    <input type="file" accept="image/*" onchange="scanImage(event)">
+    <input type="file" accept=".pdf,.jpg,.png" onchange="scanReport(event)">
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    ⚠️ This application provides educational information only.
+    It does not diagnose or treat medical conditions.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
